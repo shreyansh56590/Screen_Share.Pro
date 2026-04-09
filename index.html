@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Screen Share Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1> Screen Share Pro</h1>
+
+  <div class="top">
+    <button onclick="startScreen()"> Share Screen</button>
+    <button onclick="startCamera()"> Share Camera</button>
+  </div>
+
+  <p>Your ID: <span id="myid">...</span></p>
+
+  <div class="join-box">
+    <input type="text" id="joinid" placeholder="Enter ID to connect">
+    <button onclick="join()">— Connect</button>
+  </div>
+
+  <video id="video" autoplay playsinline></video>
+
+  <div class="chat">
+    <div id="messages"></div>
+
+    <div class="chat-input">
+      <input type="text" id="msg" placeholder="Type message...">
+      <button onclick="sendMsg()">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
